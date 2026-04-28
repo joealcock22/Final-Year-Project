@@ -1,0 +1,14 @@
+cat > .gitignore << 'EOF'
+node_modules/
+venv/
+model/models/
+data/
+artifacts/
+cache/
+deployments/localhost.json
+__pycache__/
+*.pyc
+*.h5
+*.npy
+.env
+EOF
